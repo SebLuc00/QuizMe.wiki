@@ -5,4 +5,4 @@
 
 **Opis:**
 
- Jest to quiz wiedzy ,sprawdzający naszą wiedzę ogólną z szerokiego zakresu wiedzy.
+ Jest to quiz sprawdzający naszą wiedzę ogólną z szerokiego zakresu wiedzy.
