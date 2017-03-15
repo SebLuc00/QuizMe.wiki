@@ -1,3 +1,3 @@
-# **   Sebastian Łuczak**  - _Silnik / Wiki_
-# **   Piotr Skorupski**   - _Interfejs/Mechanika_
-# **   Wojciech Domański** - _Grafika/Mechanika_
+# 1.Sebastian Łuczak   - Silnik/Wiki
+# 2.Piotr Skorupski    - Interfejs/Mechanika
+# 3.Wojciech Domański  - Grafika/Mechanika 
