@@ -1,1 +1,1 @@
-brak
+30.03.2017 - Dodany wstępny interfejs + splash screen + przejścia między stronami
