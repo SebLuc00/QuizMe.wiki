@@ -6,7 +6,7 @@
 **Narzędzia**
 
     - Android Studio 
-    
+    - GIMP
 
 ****2. Diagramy klas****
 
