@@ -11,3 +11,4 @@
 -Zablokowanie obrotu ekranu
 -Ogólna poprawa kodu i mniejszych błędów
 -Główne okno gry, przyznawanie punktów
+-Dodawanie nazwy gracza do tabeli wyników
