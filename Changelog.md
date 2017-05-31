@@ -12,3 +12,13 @@
 -Ogólna poprawa kodu i mniejszych błędów
 -Główne okno gry, przyznawanie punktów
 -Dodawanie nazwy gracza do tabeli wyników
+
+24.05.2017 : 
+Powiększenie bazy pytań
+Dodanie opcji przechowywania wyników po  wyjściu   z aplikacji
+Dodanie przycisku resetu wyników
+Usprawnienie działania aplikacji
+Naprawa wielu małych błędów i bugów
+Poprawa niektórych animacji i grafik
+Zamknięcie projektu  
+
